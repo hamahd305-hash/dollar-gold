@@ -21,5 +21,6 @@ workflows:
           mkdir -p Payload
           cp -R "$APP_PATH" Payload/
           zip -r DollarGold-unsigned.ipa Payload
+          zip DollarGold-unsigned.zip DollarGold-unsigned.ipa
     artifacts:
-      - DollarGold-unsigned.ipa
+      - DollarGold-unsigned.zip
